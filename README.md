@@ -5,7 +5,7 @@
 ### Plataforma web de asesoramiento automovilístico
 
 ![Curso](https://img.shields.io/badge/Curso-1º_DAW-2563EB?style=for-the-badge)
-![Estado](https://img.shields.io/badge/Estado-En_desarrollo-orange?style=for-the-badge)
+![Estado](https://img.shields.io/badge/Estado-En_análisis-orange?style=for-the-badge)
 ![Equipo](https://img.shields.io/badge/Equipo-5_integrantes-16A34A?style=for-the-badge)
 
 *Encuentra el vehículo que mejor se adapta a ti.*
@@ -50,7 +50,7 @@ El proyecto consiste en desarrollar una plataforma web de consultoría automovil
 - Asesoramiento personalizado.
 - Panel de administración.
 
-## 🛠️ Tecnologías previstas
+## 💻 Tecnologías de desarrollo previstas
 
 <div align="center">
 
@@ -59,12 +59,42 @@ El proyecto consiste en desarrollar una plataforma web de consultoría automovil
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
-## 📋 Fases del proyecto
+## 🛠️ Herramientas de organización y colaboración
+
+<div align="center">
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Projects](https://img.shields.io/badge/GitHub_Projects-24292F?style=for-the-badge&logo=github&logoColor=white)
+![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)
+
+</div>
+
+| Herramienta | Uso |
+| :--- | :--- |
+| Git | Control de versiones. |
+| GitHub | Repositorio y colaboración. |
+| GitHub Projects | Planificación y seguimiento de tareas. |
+| GitHub Issues | Gestión de requisitos, tareas e incidencias. |
+| Obsidian | Gestión del conocimiento y organización interna. |
+
+## 📋 Metodología de trabajo
+
+El equipo seguirá una metodología de desarrollo colaborativo basada en la planificación, la revisión continua y el control de versiones.
+
+Se utilizarán las siguientes prácticas:
+
+- Organización de tareas mediante tableros Kanban.
+- Desarrollo mediante ramas independientes.
+- Revisión de cambios mediante Pull Requests.
+- Documentación de requisitos e historias de usuario.
+- Gestión del conocimiento mediante Obsidian.
+- Validación de las diferentes fases del proyecto.
+
+## 📅 Fases del proyecto
 
 - [x] Creación del repositorio.
 - [ ] Análisis de requisitos.
@@ -79,11 +109,23 @@ El proyecto consiste en desarrollar una plataforma web de consultoría automovil
 
 ## 📂 Documentación
 
-La documentación técnica y funcional del proyecto se encuentra en el directorio `docs/`.
+La documentación oficial, técnica y funcional del proyecto se encuentra en el directorio `docs/`.
+
+Obsidian se utilizará como espacio de gestión del conocimiento para organizar:
+
+- Actas de reuniones.
+- Apuntes del equipo.
+- Investigación y referencias.
+- Ideas y propuestas.
+- Decisiones técnicas.
+- Seguimiento de acuerdos.
+- Conocimientos adquiridos durante el desarrollo.
 
 ## 📊 Gestión del proyecto
 
-El equipo utiliza GitHub Projects para la planificación, asignación y seguimiento de tareas, junto con GitHub Issues y Pull Requests para gestionar el desarrollo colaborativo.
+GitHub Projects será la herramienta principal para la planificación, asignación y seguimiento de las tareas del equipo.
+
+Obsidian complementará esta herramienta mediante la organización de la información y el conocimiento generado durante el ciclo de desarrollo.
 
 ---
 
