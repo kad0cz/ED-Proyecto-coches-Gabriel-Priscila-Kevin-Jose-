@@ -32,6 +32,7 @@ Profesional encargado de proporcionar asesoramiento automovilístico a los clien
 
 Responsabilidades y permisos:
 
+- Iniciar y cerrar sesión.
 - Consultar las solicitudes asignadas.
 - Analizar las necesidades de los clientes.
 - Recomendar vehículos.
@@ -44,6 +45,7 @@ Usuario encargado de gestionar y supervisar el funcionamiento de la plataforma.
 
 Responsabilidades y permisos:
 
+- Iniciar y cerrar sesión.
 - Gestionar usuarios y permisos.
 - Gestionar el catálogo de vehículos.
 - Crear, modificar y retirar vehículos.
